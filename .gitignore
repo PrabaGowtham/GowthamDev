@@ -1,0 +1,4 @@
+local-config.php
+dbconfig.php
+/vendor/
+.env
